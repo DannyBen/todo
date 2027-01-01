@@ -6,7 +6,7 @@ require (
 	github.com/ergochat/readline v0.1.3
 	golang.org/x/sys v0.47.0
 	golang.org/x/term v0.36.0
-	golang.org/x/text v0.9.0
+	golang.org/x/text v0.39.0
 	modernc.org/sqlite v1.59.0
 )
 
